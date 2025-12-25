@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<style>
+		body {
+			font-family: Arial, sans-serif;
+			max-width: 600px;
+			margin: 0 auto;
+			padding: 20px;
+			background-color: #f5f5f5;
+		}
+		.email-container {
+			background-color: white;
+			border-radius: 8px;
+			box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+			overflow: hidden;
+		}
+		.header {
+			background-color: #2196F3;
+			color: white;
+			padding: 20px;
+			text-align: center;
+		}
+		.content {
+			padding: 30px;
+		}
+		.title {
+			font-size: 24px;
+			font-weight: bold;
+			color: #333;
+			margin-bottom: 20px;
+		}
+		.body {
+			font-size: 16px;
+			line-height: 1.6;
+			color: #555;
+			white-space: pre-wrap;
+		}
+		.footer {
+			padding: 20px;
+			text-align: center;
+			font-size: 12px;
+			color: #999;
+			border-top: 1px solid #eee;
+		}
+	</style>
+</head>
+<body>
+	<div class="email-container">
+		<div class="header">
+			<h1>Notification</h1>
+		</div>
+		<div class="content">
+			<div class="title">{{title}}</div>
+			<div class="body">{{body}}</div>
+		</div>
+		<div class="footer">
+			This is an automated notification. Please do not reply to this email.
+		</div>
+	</div>
+</body>
+</html>
